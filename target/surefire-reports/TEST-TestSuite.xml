@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="159.391" tests="36" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="webdriver.chrome.driver" value="C:\Users\HP\.cache\selenium\chromedriver\win64\144.0.7559.133\chromedriver.exe"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\HP\eclipse-workspace\CapstoneProjectFlipkart\target\test-classes;C:\Users\HP\eclipse-workspace\CapstoneProjectFlipkart\target\classes;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-java\4.40.0\selenium-java-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-api\4.40.0\selenium-api-4.40.0.jar;C:\Users\HP\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.40.0\selenium-chrome-driver-4.40.0.jar;C:\Users\HP\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.40.0\selenium-chromium-driver-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-json\4.40.0\selenium-json-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.40.0\selenium-manager-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v142\4.40.0\selenium-devtools-v142-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v143\4.40.0\selenium-devtools-v143-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v144\4.40.0\selenium-devtools-v144-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.40.0\selenium-edge-driver-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.40.0\selenium-firefox-driver-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-http\4.40.0\selenium-http-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.40.0\selenium-ie-driver-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.40.0\selenium-remote-driver-4.40.0.jar;C:\Users\HP\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\HP\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\HP\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\HP\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-api\1.58.0\opentelemetry-api-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-context\1.58.0\opentelemetry-context-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-common\1.58.0\opentelemetry-common-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.58.0\opentelemetry-exporter-logging-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.58.0\opentelemetry-sdk-common-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.58.0\opentelemetry-sdk-extension-autoconfigure-spi-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.58.0\opentelemetry-sdk-extension-autoconfigure-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.58.0\opentelemetry-sdk-trace-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.58.0\opentelemetry-sdk-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.58.0\opentelemetry-sdk-metrics-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.58.0\opentelemetry-sdk-logs-1.58.0.jar;C:\Users\HP\.m2\repository\net\bytebuddy\byte-buddy\1.18.4\byte-buddy-1.18.4.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-os\4.40.0\selenium-os-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.40.0\selenium-safari-driver-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-support\4.40.0\selenium-support-4.40.0.jar;C:\Users\HP\.m2\repository\io\github\bonigarcia\webdrivermanager\6.3.3\webdrivermanager-6.3.3.jar;C:\Users\HP\.m2\repository\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar;C:\Users\HP\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;C:\Users\HP\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\HP\.m2\repository\com\github\docker-java\docker-java\3.6.0\docker-java-3.6.0.jar;C:\Users\HP\.m2\repository\com\github\docker-java\docker-java-core\3.6.0\docker-java-core-3.6.0.jar;C:\Users\HP\.m2\repository\com\github\docker-java\docker-java-api\3.6.0\docker-java-api-3.6.0.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.19.2\jackson-annotations-2.19.2.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.19.2\jackson-databind-2.19.2.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.19.2\jackson-core-2.19.2.jar;C:\Users\HP\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\HP\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.6.0\docker-java-transport-httpclient5-3.6.0.jar;C:\Users\HP\.m2\repository\com\github\docker-java\docker-java-transport\3.6.0\docker-java-transport-3.6.0.jar;C:\Users\HP\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\Users\HP\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\HP\.m2\repository\org\apache\commons\commons-lang3\3.19.0\commons-lang3-3.19.0.jar;C:\Users\HP\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\HP\.m2\repository\commons-codec\commons-codec\1.19.0\commons-codec-1.19.0.jar;C:\Users\HP\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\Users\HP\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\Users\HP\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\Users\HP\.m2\repository\org\testng\testng\7.12.0\testng-7.12.0.jar;C:\Users\HP\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\HP\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-java\7.34.2\cucumber-java-7.34.2.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-core\7.34.2\cucumber-core-7.34.2.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-gherkin\7.34.2\cucumber-gherkin-7.34.2.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.34.2\cucumber-gherkin-messages-7.34.2.jar;C:\Users\HP\.m2\repository\io\cucumber\gherkin\36.1.0\gherkin-36.1.0.jar;C:\Users\HP\.m2\repository\io\cucumber\messages\30.1.0\messages-30.1.0.jar;C:\Users\HP\.m2\repository\io\cucumber\messages-ndjson\0.3.0\messages-ndjson-0.3.0.jar;C:\Users\HP\.m2\repository\io\cucumber\pretty-formatter\2.4.1\pretty-formatter-2.4.1.jar;C:\Users\HP\.m2\repository\io\cucumber\query\14.7.0\query-14.7.0.jar;C:\Users\HP\.m2\repository\io\cucumber\teamcity-formatter\0.2.0\teamcity-formatter-0.2.0.jar;C:\Users\HP\.m2\repository\io\cucumber\testng-xml-formatter\0.7.0\testng-xml-formatter-0.7.0.jar;C:\Users\HP\.m2\repository\io\cucumber\usage-formatter\0.1.0\usage-formatter-0.1.0.jar;C:\Users\HP\.m2\repository\io\cucumber\tag-expressions\8.1.0\tag-expressions-8.1.0.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-expressions\18.1.0\cucumber-expressions-18.1.0.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-json-formatter\0.3.2\cucumber-json-formatter-0.3.2.jar;C:\Users\HP\.m2\repository\io\cucumber\datatable\7.34.2\datatable-7.34.2.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-plugin\7.34.2\cucumber-plugin-7.34.2.jar;C:\Users\HP\.m2\repository\io\cucumber\docstring\7.34.2\docstring-7.34.2.jar;C:\Users\HP\.m2\repository\io\cucumber\html-formatter\22.3.0\html-formatter-22.3.0.jar;C:\Users\HP\.m2\repository\io\cucumber\junit-xml-formatter\0.11.0\junit-xml-formatter-0.11.0.jar;C:\Users\HP\.m2\repository\io\cucumber\ci-environment\12.0.0\ci-environment-12.0.0.jar;C:\Users\HP\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-testng\7.34.2\cucumber-testng-7.34.2.jar;C:\Users\HP\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\HP\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\HP\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\HP\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\HP\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\HP\.m2\repository\org\apache\poi\poi-ooxml\5.5.1\poi-ooxml-5.5.1.jar;C:\Users\HP\.m2\repository\org\apache\poi\poi\5.5.1\poi-5.5.1.jar;C:\Users\HP\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\HP\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\HP\.m2\repository\org\apache\poi\poi-ooxml-lite\5.5.1\poi-ooxml-lite-5.5.1.jar;C:\Users\HP\.m2\repository\org\apache\xmlbeans\xmlbeans\5.3.0\xmlbeans-5.3.0.jar;C:\Users\HP\.m2\repository\commons-io\commons-io\2.21.0\commons-io-2.21.0.jar;C:\Users\HP\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\HP\.m2\repository\org\apache\logging\log4j\log4j-api\2.24.3\log4j-api-2.24.3.jar;C:\Users\HP\.m2\repository\org\apache\commons\commons-collections4\4.5.0\commons-collections4-4.5.0.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21.0.10\bin"/>
+    <property name="sun.java.command" value="C:\Users\HP\AppData\Local\Temp\surefire1884138845354574717\surefirebooter-20260212021217412_3.jar C:\Users\HP\AppData\Local\Temp\surefire1884138845354574717 2026-02-12T02-12-17_277-jvmRun1 surefire-20260212021217412_1tmp surefire_0-20260212021217412_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\HP\eclipse-workspace\CapstoneProjectFlipkart\target\test-classes;C:\Users\HP\eclipse-workspace\CapstoneProjectFlipkart\target\classes;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-java\4.40.0\selenium-java-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-api\4.40.0\selenium-api-4.40.0.jar;C:\Users\HP\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.40.0\selenium-chrome-driver-4.40.0.jar;C:\Users\HP\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.40.0\selenium-chromium-driver-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-json\4.40.0\selenium-json-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.40.0\selenium-manager-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v142\4.40.0\selenium-devtools-v142-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v143\4.40.0\selenium-devtools-v143-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v144\4.40.0\selenium-devtools-v144-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.40.0\selenium-edge-driver-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.40.0\selenium-firefox-driver-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-http\4.40.0\selenium-http-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.40.0\selenium-ie-driver-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.40.0\selenium-remote-driver-4.40.0.jar;C:\Users\HP\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\HP\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\HP\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\HP\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-api\1.58.0\opentelemetry-api-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-context\1.58.0\opentelemetry-context-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-common\1.58.0\opentelemetry-common-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.58.0\opentelemetry-exporter-logging-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.58.0\opentelemetry-sdk-common-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.58.0\opentelemetry-sdk-extension-autoconfigure-spi-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.58.0\opentelemetry-sdk-extension-autoconfigure-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.58.0\opentelemetry-sdk-trace-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.58.0\opentelemetry-sdk-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.58.0\opentelemetry-sdk-metrics-1.58.0.jar;C:\Users\HP\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.58.0\opentelemetry-sdk-logs-1.58.0.jar;C:\Users\HP\.m2\repository\net\bytebuddy\byte-buddy\1.18.4\byte-buddy-1.18.4.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-os\4.40.0\selenium-os-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.40.0\selenium-safari-driver-4.40.0.jar;C:\Users\HP\.m2\repository\org\seleniumhq\selenium\selenium-support\4.40.0\selenium-support-4.40.0.jar;C:\Users\HP\.m2\repository\io\github\bonigarcia\webdrivermanager\6.3.3\webdrivermanager-6.3.3.jar;C:\Users\HP\.m2\repository\org\slf4j\slf4j-api\2.0.17\slf4j-api-2.0.17.jar;C:\Users\HP\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;C:\Users\HP\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\HP\.m2\repository\com\github\docker-java\docker-java\3.6.0\docker-java-3.6.0.jar;C:\Users\HP\.m2\repository\com\github\docker-java\docker-java-core\3.6.0\docker-java-core-3.6.0.jar;C:\Users\HP\.m2\repository\com\github\docker-java\docker-java-api\3.6.0\docker-java-api-3.6.0.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.19.2\jackson-annotations-2.19.2.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.19.2\jackson-databind-2.19.2.jar;C:\Users\HP\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.19.2\jackson-core-2.19.2.jar;C:\Users\HP\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\HP\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.6.0\docker-java-transport-httpclient5-3.6.0.jar;C:\Users\HP\.m2\repository\com\github\docker-java\docker-java-transport\3.6.0\docker-java-transport-3.6.0.jar;C:\Users\HP\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\Users\HP\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\HP\.m2\repository\org\apache\commons\commons-lang3\3.19.0\commons-lang3-3.19.0.jar;C:\Users\HP\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\HP\.m2\repository\commons-codec\commons-codec\1.19.0\commons-codec-1.19.0.jar;C:\Users\HP\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\Users\HP\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\Users\HP\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\Users\HP\.m2\repository\org\testng\testng\7.12.0\testng-7.12.0.jar;C:\Users\HP\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\HP\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-java\7.34.2\cucumber-java-7.34.2.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-core\7.34.2\cucumber-core-7.34.2.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-gherkin\7.34.2\cucumber-gherkin-7.34.2.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.34.2\cucumber-gherkin-messages-7.34.2.jar;C:\Users\HP\.m2\repository\io\cucumber\gherkin\36.1.0\gherkin-36.1.0.jar;C:\Users\HP\.m2\repository\io\cucumber\messages\30.1.0\messages-30.1.0.jar;C:\Users\HP\.m2\repository\io\cucumber\messages-ndjson\0.3.0\messages-ndjson-0.3.0.jar;C:\Users\HP\.m2\repository\io\cucumber\pretty-formatter\2.4.1\pretty-formatter-2.4.1.jar;C:\Users\HP\.m2\repository\io\cucumber\query\14.7.0\query-14.7.0.jar;C:\Users\HP\.m2\repository\io\cucumber\teamcity-formatter\0.2.0\teamcity-formatter-0.2.0.jar;C:\Users\HP\.m2\repository\io\cucumber\testng-xml-formatter\0.7.0\testng-xml-formatter-0.7.0.jar;C:\Users\HP\.m2\repository\io\cucumber\usage-formatter\0.1.0\usage-formatter-0.1.0.jar;C:\Users\HP\.m2\repository\io\cucumber\tag-expressions\8.1.0\tag-expressions-8.1.0.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-expressions\18.1.0\cucumber-expressions-18.1.0.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-json-formatter\0.3.2\cucumber-json-formatter-0.3.2.jar;C:\Users\HP\.m2\repository\io\cucumber\datatable\7.34.2\datatable-7.34.2.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-plugin\7.34.2\cucumber-plugin-7.34.2.jar;C:\Users\HP\.m2\repository\io\cucumber\docstring\7.34.2\docstring-7.34.2.jar;C:\Users\HP\.m2\repository\io\cucumber\html-formatter\22.3.0\html-formatter-22.3.0.jar;C:\Users\HP\.m2\repository\io\cucumber\junit-xml-formatter\0.11.0\junit-xml-formatter-0.11.0.jar;C:\Users\HP\.m2\repository\io\cucumber\ci-environment\12.0.0\ci-environment-12.0.0.jar;C:\Users\HP\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\HP\.m2\repository\io\cucumber\cucumber-testng\7.34.2\cucumber-testng-7.34.2.jar;C:\Users\HP\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\HP\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\HP\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\HP\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\HP\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\HP\.m2\repository\org\apache\poi\poi-ooxml\5.5.1\poi-ooxml-5.5.1.jar;C:\Users\HP\.m2\repository\org\apache\poi\poi\5.5.1\poi-5.5.1.jar;C:\Users\HP\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\HP\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\HP\.m2\repository\org\apache\poi\poi-ooxml-lite\5.5.1\poi-ooxml-lite-5.5.1.jar;C:\Users\HP\.m2\repository\org\apache\xmlbeans\xmlbeans\5.3.0\xmlbeans-5.3.0.jar;C:\Users\HP\.m2\repository\commons-io\commons-io\2.21.0\commons-io-2.21.0.jar;C:\Users\HP\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\HP\.m2\repository\org\apache\logging\log4j\log4j-api\2.24.3\log4j-api-2.24.3.jar;C:\Users\HP\.m2\repository\org\apache\commons\commons-collections4\4.5.0\commons-collections4-4.5.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\HP"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21.0.10"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\HP\eclipse-workspace\CapstoneProjectFlipkart"/>
+    <property name="style.color" value="always"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\HP\AppData\Local\Temp\surefire1884138845354574717\surefirebooter-20260212021217412_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.10+8-LTS-217"/>
+    <property name="user.name" value="HP"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\HP\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\HP\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.10"/>
+    <property name="user.dir" value="C:\Users\HP\eclipse-workspace\CapstoneProjectFlipkart"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:/Users/HP/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741/jre/bin/server;C:/Users/HP/.p2/pool/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.9.v20251105-0741/jre/bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Apache\maven\apache-maven-3.9.12\bin;C:\Users\HP\AppData\Local\Programs\Python\Launcher\;C:\Users\HP\AppData\Local\Microsoft\WindowsApps;;C:\Users\HP\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\HP\OneDrive\Desktop;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.10+8-LTS-217"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;Add product to cart from product details page&quot;, &quot;Flipkart Cart Module&quot;](1)" classname="runners.TestRunner" time="7.404">
+    <system-out><![CDATA[
+Scenario: Add product to cart from product details page # src/test/resources/features/Cart.feature:3
+  ✔ Given user launches Flipkart                        # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for a valid product "laptop"     # stepdefinitions.SearchSteps.user_searches_for_valid_product(java.lang.String)
+  ✔ And user clicks on a product                        # stepdefinitions.ProductDetailsSteps.user_clicks_on_a_product()
+  ✔ And user adds product to cart                       # stepdefinitions.CartSteps.user_adds_product_to_cart()
+  ✔ Then cart page should be displayed                  # stepdefinitions.CartSteps.cart_page_should_be_displayed()
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify product is added to cart successfully&quot;, &quot;Flipkart Cart Module&quot;](2)" classname="runners.TestRunner" time="2.32">
+    <system-out><![CDATA[
+Scenario: Verify product is added to cart successfully # src/test/resources/features/Cart.feature:10
+  ✔ Given user is on cart page                         # stepdefinitions.CartSteps.user_is_on_cart_page()
+  ✔ Then product should be added to cart successfully  # stepdefinitions.CartSteps.product_should_be_added_to_cart_successfully()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify cart item count is updated&quot;, &quot;Flipkart Cart Module&quot;](3)" classname="runners.TestRunner" time="2.349">
+    <system-out><![CDATA[
+Scenario: Verify cart item count is updated # src/test/resources/features/Cart.feature:14
+  ✔ Given user is on cart page              # stepdefinitions.CartSteps.user_is_on_cart_page()
+  ✔ Then cart item count should be updated  # stepdefinitions.CartSteps.cart_item_count_should_be_updated()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Increase product quantity in cart&quot;, &quot;Flipkart Cart Module&quot;](4)" classname="runners.TestRunner" time="2.192">
+    <system-out><![CDATA[
+Scenario: Increase product quantity in cart # src/test/resources/features/Cart.feature:18
+  ✔ Given user is on cart page              # stepdefinitions.CartSteps.user_is_on_cart_page()
+  ✔ When user increases product quantity    # stepdefinitions.CartSteps.user_increases_product_quantity()
+  ✔ Then product quantity should increase   # stepdefinitions.CartSteps.product_quantity_should_increase()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Decrease product quantity in cart&quot;, &quot;Flipkart Cart Module&quot;](5)" classname="runners.TestRunner" time="2.384">
+    <system-out><![CDATA[
+Scenario: Decrease product quantity in cart # src/test/resources/features/Cart.feature:23
+  ✔ Given user is on cart page              # stepdefinitions.CartSteps.user_is_on_cart_page()
+  ✔ When user decreases product quantity    # stepdefinitions.CartSteps.user_decreases_product_quantity()
+  ✔ Then product quantity should decrease   # stepdefinitions.CartSteps.product_quantity_should_decrease()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Remove product from cart&quot;, &quot;Flipkart Cart Module&quot;](6)" classname="runners.TestRunner" time="2.326">
+    <system-out><![CDATA[
+Scenario: Remove product from cart      # src/test/resources/features/Cart.feature:28
+  ✔ Given user is on cart page          # stepdefinitions.CartSteps.user_is_on_cart_page()
+  ✔ When user removes product from cart # stepdefinitions.CartSteps.user_removes_product_from_cart()
+  ✔ Then cart should be empty           # stepdefinitions.CartSteps.cart_should_be_empty()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify empty cart message is displayed&quot;, &quot;Flipkart Cart Module&quot;](7)" classname="runners.TestRunner" time="2.126">
+    <system-out><![CDATA[
+Scenario: Verify empty cart message is displayed # src/test/resources/features/Cart.feature:33
+  ✔ Given cart is empty                          # stepdefinitions.CartSteps.cart_is_empty()
+  ✔ Then empty cart message should be visible    # stepdefinitions.CartSteps.empty_cart_message_should_be_visible()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify Flipkart home page loads successfully&quot;, &quot;Flipkart Home Page Module&quot;](8)" classname="runners.TestRunner" time="1.928">
+    <system-out><![CDATA[
+Scenario: Verify Flipkart home page loads successfully # src/test/resources/features/Home.feature:3
+  ✔ Given user launches Flipkart                       # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ Then Flipkart home page should load successfully   # stepdefinitions.HomeSteps.flipkart_home_page_should_load_successfully()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify login popup is displayed on page load&quot;, &quot;Flipkart Home Page Module&quot;](9)" classname="runners.TestRunner" time="1.773">
+    <system-out><![CDATA[
+Scenario: Verify login popup is displayed on page load # src/test/resources/features/Home.feature:7
+  ✔ Given user launches Flipkart                       # stepdefinitions.HomeSteps.user_launches_flipkart()
+Login popup displayed: false
+  ✔ Then login popup should be displayed               # stepdefinitions.HomeSteps.login_popup_should_be_displayed()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Close login popup and verify user remains on home page&quot;, &quot;Flipkart Home Page Module&quot;](10)" classname="runners.TestRunner" time="2.176">
+    <system-out><![CDATA[
+Scenario: Close login popup and verify user remains on home page # src/test/resources/features/Home.feature:11
+  ✔ Given user launches Flipkart                                 # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user closes login popup                                 # stepdefinitions.HomeSteps.user_closes_login_popup()
+  ✔ Then user should remain on home page                         # stepdefinitions.HomeSteps.user_should_remain_on_home_page()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify presence of search box on home page&quot;, &quot;Flipkart Home Page Module&quot;](11)" classname="runners.TestRunner" time="2.256">
+    <system-out><![CDATA[
+Scenario: Verify presence of search box on home page # src/test/resources/features/Home.feature:16
+  ✔ Given user launches Flipkart                     # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user closes login popup                     # stepdefinitions.HomeSteps.user_closes_login_popup()
+  ✔ Then search box should be visible on home page   # stepdefinitions.HomeSteps.search_box_should_be_visible_on_home_page()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify presence of category menu items&quot;, &quot;Flipkart Home Page Module&quot;](12)" classname="runners.TestRunner" time="2.005">
+    <system-out><![CDATA[
+Scenario: Verify presence of category menu items # src/test/resources/features/Home.feature:21
+  ✔ Given user launches Flipkart                 # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user closes login popup                 # stepdefinitions.HomeSteps.user_closes_login_popup()
+Category menu items displayed: false
+  ✔ Then category menu items should be displayed # stepdefinitions.HomeSteps.category_menu_items_should_be_displayed()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify presence of banners and promotional sections&quot;, &quot;Flipkart Home Page Module&quot;](13)" classname="runners.TestRunner" time="2.29">
+    <system-out><![CDATA[
+Scenario: Verify presence of banners and promotional sections # src/test/resources/features/Home.feature:26
+  ✔ Given user launches Flipkart                              # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user closes login popup                              # stepdefinitions.HomeSteps.user_closes_login_popup()
+Banners/promotions displayed: false
+  ✔ Then banners and promotional sections should be visible   # stepdefinitions.HomeSteps.banners_and_promotional_sections_should_be_visible()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Navigate to a category from home page&quot;, &quot;Flipkart Navigation Module&quot;](14)" classname="runners.TestRunner" time="4.043">
+    <system-out><![CDATA[
+Scenario: Navigate to a category from home page # src/test/resources/features/Navigation.feature:3
+  ✔ Given user launches Flipkart                # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user clicks on "Mobiles" category      # stepdefinitions.NavigationSteps.user_clicks_on_category(java.lang.String)
+  ✔ Then category page should be displayed      # stepdefinitions.NavigationSteps.category_page_should_be_displayed()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify category page is displayed&quot;, &quot;Flipkart Navigation Module&quot;](15)" classname="runners.TestRunner" time="2.637">
+    <system-out><![CDATA[
+Scenario: Verify category page is displayed    # src/test/resources/features/Navigation.feature:8
+  ✔ Given user navigates to "Mobiles" category # stepdefinitions.NavigationSteps.user_navigates_to_category(java.lang.String)
+  ✔ Then category page should be displayed     # stepdefinitions.NavigationSteps.category_page_should_be_displayed()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Navigate back to home page using logo&quot;, &quot;Flipkart Navigation Module&quot;](16)" classname="runners.TestRunner" time="4.64">
+    <system-out><![CDATA[
+Scenario: Navigate back to home page using logo # src/test/resources/features/Navigation.feature:12
+  ✔ Given user is on category page              # stepdefinitions.NavigationSteps.user_is_on_category_page()
+  ✔ When user clicks on Flipkart logo           # stepdefinitions.NavigationSteps.user_clicks_on_flipkart_logo()
+  ✔ Then home page should be displayed          # stepdefinitions.NavigationSteps.home_page_should_be_displayed()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify navigation between pages works correctly&quot;, &quot;Flipkart Navigation Module&quot;](17)" classname="runners.TestRunner" time="6.129">
+    <system-out><![CDATA[
+Scenario: Verify navigation between pages works correctly # src/test/resources/features/Navigation.feature:17
+  ✔ Given user launches Flipkart                          # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user clicks on "Mobiles" category                # stepdefinitions.NavigationSteps.user_clicks_on_category(java.lang.String)
+  ✔ And user clicks on Flipkart logo                      # stepdefinitions.NavigationSteps.user_clicks_on_flipkart_logo()
+  ✔ Then home page should be displayed                    # stepdefinitions.NavigationSteps.home_page_should_be_displayed()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Navigate to product details page&quot;, &quot;Flipkart Product Details Page Module&quot;](18)" classname="runners.TestRunner" time="7.669">
+    <system-out><![CDATA[
+Scenario: Navigate to product details page          # src/test/resources/features/ProductDetails.feature:3
+  ✔ Given user launches Flipkart                    # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for a valid product "laptop" # stepdefinitions.SearchSteps.user_searches_for_valid_product(java.lang.String)
+  ✔ And user clicks on a product                    # stepdefinitions.ProductDetailsSteps.user_clicks_on_a_product()
+  ✔ Then product details page should be displayed   # stepdefinitions.ProductDetailsSteps.product_details_page_should_be_displayed()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify product title is displayed&quot;, &quot;Flipkart Product Details Page Module&quot;](19)" classname="runners.TestRunner" time="7.231">
+    <system-out><![CDATA[
+Scenario: Verify product title is displayed         # src/test/resources/features/ProductDetails.feature:9
+  ✔ Given user launches Flipkart                    # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for a valid product "laptop" # stepdefinitions.SearchSteps.user_searches_for_valid_product(java.lang.String)
+  ✔ And user clicks on a product                    # stepdefinitions.ProductDetailsSteps.user_clicks_on_a_product()
+  ✔ Then product title should be visible            # stepdefinitions.ProductDetailsSteps.product_title_should_be_visible()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify product price is displayed&quot;, &quot;Flipkart Product Details Page Module&quot;](20)" classname="runners.TestRunner" time="7.4">
+    <system-out><![CDATA[
+Scenario: Verify product price is displayed         # src/test/resources/features/ProductDetails.feature:15
+  ✔ Given user launches Flipkart                    # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for a valid product "laptop" # stepdefinitions.SearchSteps.user_searches_for_valid_product(java.lang.String)
+  ✔ And user clicks on a product                    # stepdefinitions.ProductDetailsSteps.user_clicks_on_a_product()
+  ✔ Then product price should be visible            # stepdefinitions.ProductDetailsSteps.product_price_should_be_visible()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify product images are displayed&quot;, &quot;Flipkart Product Details Page Module&quot;](21)" classname="runners.TestRunner" time="6.967">
+    <system-out><![CDATA[
+Scenario: Verify product images are displayed       # src/test/resources/features/ProductDetails.feature:21
+  ✔ Given user launches Flipkart                    # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for a valid product "laptop" # stepdefinitions.SearchSteps.user_searches_for_valid_product(java.lang.String)
+  ✔ And user clicks on a product                    # stepdefinitions.ProductDetailsSteps.user_clicks_on_a_product()
+  ✔ Then product images should be visible           # stepdefinitions.ProductDetailsSteps.product_images_should_be_visible()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify product description section is visible&quot;, &quot;Flipkart Product Details Page Module&quot;](22)" classname="runners.TestRunner" time="6.805">
+    <system-out><![CDATA[
+Scenario: Verify product description section is visible # src/test/resources/features/ProductDetails.feature:27
+  ✔ Given user launches Flipkart                        # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for a valid product "laptop"     # stepdefinitions.SearchSteps.user_searches_for_valid_product(java.lang.String)
+  ✔ And user clicks on a product                        # stepdefinitions.ProductDetailsSteps.user_clicks_on_a_product()
+  ✔ Then product description should be visible          # stepdefinitions.ProductDetailsSteps.product_description_should_be_visible()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify product listing page displays multiple products&quot;, &quot;Flipkart Product Listing Page Module&quot;](23)" classname="runners.TestRunner" time="4.502">
+    <system-out><![CDATA[
+Scenario: Verify product listing page displays multiple products # src/test/resources/features/ProductListing.feature:3
+  ✔ Given user launches Flipkart                                 # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for a valid product "laptop"              # stepdefinitions.SearchSteps.user_searches_for_valid_product(java.lang.String)
+  ✔ Then multiple products should be displayed                   # stepdefinitions.ProductListingSteps.multiple_products_should_be_displayed()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Apply price filter and verify filtered results&quot;, &quot;Flipkart Product Listing Page Module&quot;](24)" classname="runners.TestRunner" time="4.883">
+    <system-out><![CDATA[
+Scenario: Apply price filter and verify filtered results # src/test/resources/features/ProductListing.feature:8
+  ✔ Given user launches Flipkart                         # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for a valid product "laptop"      # stepdefinitions.SearchSteps.user_searches_for_valid_product(java.lang.String)
+  ✔ And user applies price filter                        # stepdefinitions.ProductListingSteps.user_applies_price_filter()
+  ✔ Then filtered products should be displayed           # stepdefinitions.ProductListingSteps.filtered_products_should_be_displayed()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Apply brand filter and verify filtered results&quot;, &quot;Flipkart Product Listing Page Module&quot;](25)" classname="runners.TestRunner" time="5.232">
+    <system-out><![CDATA[
+Scenario: Apply brand filter and verify filtered results # src/test/resources/features/ProductListing.feature:14
+  ✔ Given user launches Flipkart                         # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for a valid product "laptop"      # stepdefinitions.SearchSteps.user_searches_for_valid_product(java.lang.String)
+  ✔ And user applies brand filter                        # stepdefinitions.ProductListingSteps.user_applies_brand_filter()
+  ✔ Then filtered products should be displayed           # stepdefinitions.ProductListingSteps.filtered_products_should_be_displayed()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Clear applied filters and verify results reset&quot;, &quot;Flipkart Product Listing Page Module&quot;](26)" classname="runners.TestRunner" time="5.019">
+    <system-out><![CDATA[
+Scenario: Clear applied filters and verify results reset # src/test/resources/features/ProductListing.feature:20
+  ✔ Given user launches Flipkart                         # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for a valid product "laptop"      # stepdefinitions.SearchSteps.user_searches_for_valid_product(java.lang.String)
+  ✔ And user applies brand filter                        # stepdefinitions.ProductListingSteps.user_applies_brand_filter()
+  ✔ And user clears all filters                          # stepdefinitions.ProductListingSteps.user_clears_all_filters()
+  ✔ Then multiple products should be displayed           # stepdefinitions.ProductListingSteps.multiple_products_should_be_displayed()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify product count changes after applying filters&quot;, &quot;Flipkart Product Listing Page Module&quot;](27)" classname="runners.TestRunner" time="4.631">
+    <system-out><![CDATA[
+Scenario: Verify product count changes after applying filters # src/test/resources/features/ProductListing.feature:27
+  ✔ Given user launches Flipkart                              # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for a valid product "laptop"           # stepdefinitions.SearchSteps.user_searches_for_valid_product(java.lang.String)
+  ✔ And user applies price filter                             # stepdefinitions.ProductListingSteps.user_applies_price_filter()
+  ✔ Then product count should change                          # stepdefinitions.ProductListingSteps.product_count_should_change()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Search for a product using valid keyword&quot;, &quot;Flipkart Search Page Module&quot;](28)" classname="runners.TestRunner" time="4.995">
+    <system-out><![CDATA[
+Scenario: Search for a product using valid keyword  # src/test/resources/features/Search.feature:3
+  ✔ Given user launches Flipkart                    # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for a valid product "laptop" # stepdefinitions.SearchSteps.user_searches_for_valid_product(java.lang.String)
+  ✔ Then search results page should be displayed    # stepdefinitions.SearchSteps.search_results_page_should_be_displayed()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Search for a product using invalid keyword&quot;, &quot;Flipkart Search Page Module&quot;](29)" classname="runners.TestRunner" time="5.093">
+    <system-out><![CDATA[
+Scenario: Search for a product using invalid keyword      # src/test/resources/features/Search.feature:8
+  ✔ Given user launches Flipkart                          # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for an invalid product "abcdefxyz" # stepdefinitions.SearchSteps.user_searches_for_invalid_product(java.lang.String)
+  ✔ Then search results page should be displayed          # stepdefinitions.SearchSteps.search_results_page_should_be_displayed()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Search for a product using special characters&quot;, &quot;Flipkart Search Page Module&quot;](30)" classname="runners.TestRunner" time="4.996">
+    <system-out><![CDATA[
+Scenario: Search for a product using special characters  # src/test/resources/features/Search.feature:13
+  ✔ Given user launches Flipkart                         # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches using special characters "@@@###" # stepdefinitions.SearchSteps.user_searches_using_special_characters(java.lang.String)
+  ✔ Then search results page should be displayed         # stepdefinitions.SearchSteps.search_results_page_should_be_displayed()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify search results page is displayed&quot;, &quot;Flipkart Search Page Module&quot;](31)" classname="runners.TestRunner" time="4.869">
+    <system-out><![CDATA[
+Scenario: Verify search results page is displayed   # src/test/resources/features/Search.feature:18
+  ✔ Given user launches Flipkart                    # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for a valid product "mobile" # stepdefinitions.SearchSteps.user_searches_for_valid_product(java.lang.String)
+  ✔ Then search results page should be displayed    # stepdefinitions.SearchSteps.search_results_page_should_be_displayed()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify products are listed based on search keyword&quot;, &quot;Flipkart Search Page Module&quot;](32)" classname="runners.TestRunner" time="6.193">
+    <system-out><![CDATA[
+Scenario: Verify products are listed based on search keyword # src/test/resources/features/Search.feature:23
+  ✔ Given user launches Flipkart                             # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for a valid product "mobile"          # stepdefinitions.SearchSteps.user_searches_for_valid_product(java.lang.String)
+  ✔ Then products related to "mobile" should be listed       # stepdefinitions.SearchSteps.products_related_to_keyword_should_be_listed(java.lang.String)
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Sort products by Price Low to High&quot;, &quot;Flipkart Sorting Page Module&quot;](33)" classname="runners.TestRunner" time="5.197">
+    <system-out><![CDATA[
+Scenario: Sort products by Price Low to High          # src/test/resources/features/Sorting.feature:3
+  ✔ Given user launches Flipkart                      # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for a valid product "laptop"   # stepdefinitions.SearchSteps.user_searches_for_valid_product(java.lang.String)
+  ✔ And user sorts products by "Price -- Low to High" # stepdefinitions.SortingSteps.user_sorts_products_by(java.lang.String)
+  ✔ Then sorted products should be displayed          # stepdefinitions.SortingSteps.sorted_products_should_be_displayed()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Sort products by Price High to Low&quot;, &quot;Flipkart Sorting Page Module&quot;](34)" classname="runners.TestRunner" time="5.194">
+    <system-out><![CDATA[
+Scenario: Sort products by Price High to Low          # src/test/resources/features/Sorting.feature:9
+  ✔ Given user launches Flipkart                      # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for a valid product "laptop"   # stepdefinitions.SearchSteps.user_searches_for_valid_product(java.lang.String)
+  ✔ And user sorts products by "Price -- High to Low" # stepdefinitions.SortingSteps.user_sorts_products_by(java.lang.String)
+  ✔ Then sorted products should be displayed          # stepdefinitions.SortingSteps.sorted_products_should_be_displayed()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Sort products by Popularity&quot;, &quot;Flipkart Sorting Page Module&quot;](35)" classname="runners.TestRunner" time="5.12">
+    <system-out><![CDATA[
+Scenario: Sort products by Popularity               # src/test/resources/features/Sorting.feature:15
+  ✔ Given user launches Flipkart                    # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for a valid product "laptop" # stepdefinitions.SearchSteps.user_searches_for_valid_product(java.lang.String)
+  ✔ And user sorts products by "Popularity"         # stepdefinitions.SortingSteps.user_sorts_products_by(java.lang.String)
+  ✔ Then sorted products should be displayed        # stepdefinitions.SortingSteps.sorted_products_should_be_displayed()
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify sorting reflects correctly in product list&quot;, &quot;Flipkart Sorting Page Module&quot;](36)" classname="runners.TestRunner" time="5.559">
+    <system-out><![CDATA[
+Scenario: Verify sorting reflects correctly in product list # src/test/resources/features/Sorting.feature:21
+  ✔ Given user launches Flipkart                            # stepdefinitions.HomeSteps.user_launches_flipkart()
+  ✔ When user searches for a valid product "laptop"         # stepdefinitions.SearchSteps.user_searches_for_valid_product(java.lang.String)
+  ✔ And user sorts products by "Price -- Low to High"       # stepdefinitions.SortingSteps.user_sorts_products_by(java.lang.String)
+  ✔ Then product order should change                        # stepdefinitions.SortingSteps.product_order_should_change()
+]]></system-out>
+  </testcase>
+</testsuite>
